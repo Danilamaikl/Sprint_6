@@ -9,6 +9,7 @@ import org.junit.runners.Parameterized;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
 import pageobject.MainPage;
 import pageobject.OrderPage;
 
@@ -48,8 +49,8 @@ public class OrderTest {
 
     @Before
     public void setUp() {
-        //driver = new ChromeDriver();
-        driver = new EdgeDriver();
+        driver = new ChromeDriver();
+        //driver = new FirefoxDriver();
         driver.get("https://qa-scooter.praktikum-services.ru/");
     }
 

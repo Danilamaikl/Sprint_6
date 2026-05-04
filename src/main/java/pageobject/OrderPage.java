@@ -23,7 +23,7 @@ public class OrderPage {
     private final By comment = By.xpath("//input[@placeholder='Комментарий для курьера']");
     private final By orderButton = By.xpath("//button[text()='Заказать' and @class='Button_Button__ra12g Button_Middle__1CSJM']");
     private final By confirmButton = By.xpath("//button[text()='Да']");
-    private final By succsesful = By.xpath("//*[contains(text(),'Заказ оформлен')]");
+    private final By succsesful = By.xpath("//div[@class='Order_ModalHeader__3FDaJ']");
     public OrderPage(WebDriver driver) {
         this.driver = driver;
     }
@@ -47,6 +47,7 @@ public class OrderPage {
         driver.findElement(orderButton).click();
         driver.findElement(confirmButton).click();
     }
+
     public boolean isOrderDisplayed() {
         return driver.findElement(succsesful).isDisplayed();
     }
